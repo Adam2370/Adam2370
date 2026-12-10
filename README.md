@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Hassana
 
-<!--
-**Adam2370/Adam2370** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network Technician focused on network infrastructure, monitoring, and security.
 
-Here are some ideas to get you started:
+### What I work on
+- Network discovery and site-survey tooling (Python)
+- Network monitoring / observability platforms
+- Fortinet, UniFi, and Cisco Meraki deployments, plus OSPF routing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+- Building NetSurvey, a network discovery and site-survey tool
+- Growing into cybersecurity (SOC / network security)
+
+Los Angeles, CA
